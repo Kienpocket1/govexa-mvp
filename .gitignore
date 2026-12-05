@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+__pycache__/
+*.pyc
+dist/
+skill/*/scripts/app/
+skill/*/samples/
+skill/*/NOTICE
+.kn1/

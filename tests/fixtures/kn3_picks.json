@@ -1,0 +1,19 @@
+{"ho_so": [
+  {"truong": "nguoi_dung_don", "ma_doan": 11, "quote": "Tôi tên là Trần Văn Bình, sinh năm 1968, CCCD số 027068001234"},
+  {"truong": "dia_chi", "ma_doan": 12, "quote": "thôn Đông Thịnh, xã Đại Lai"},
+  {"truong": "loai_don", "ma_doan": 9, "quote": "ĐƠN KHIẾU NẠI"},
+  {"truong": "noi_dung_yeu_cau", "ma_doan": 14, "quote": "Tôi đề nghị UBND xã kiểm tra, đo đạc lại ranh giới và buộc hộ ông Cường tháo dỡ phần tường rào lấn chiếm."},
+  {"truong": "ket_qua_giai_quyet", "ma_doan": 34, "quote": "UBND xã không chấp nhận nội dung khiếu nại của ông Trần Văn Bình."}
+ ],
+ "su_kien": [
+  {"loai": "don", "ma_doan": 18, "quote": "Đại Lai, ngày 20 tháng 10 năm 2026", "mo_ta": "Ông Bình gửi đơn khiếu nại tiếp"},
+  {"loai": "khac", "ma_doan": 13, "quote": "Ngày 15/7/2026, hộ ông Lê Văn Cường xây tường rào lấn sang thửa đất", "mo_ta": "Hộ ông Cường xây tường rào (theo đơn)"},
+  {"loai": "don", "ma_doan": 8, "quote": "Đại Lai, ngày 05 tháng 8 năm 2026", "mo_ta": "Ông Bình gửi đơn khiếu nại"},
+  {"loai": "thu_ly", "ma_doan": 25, "quote": "Số: 45/TB-UBND, Đại Lai, ngày 12 tháng 8 năm 2026", "mo_ta": "UBND xã thông báo thụ lý"},
+  {"loai": "khac", "ma_doan": 3, "quote": "Hôm nay, ngày 02/9/2026, tại nhà văn hóa thôn Đông Thịnh, Tổ hòa giải thôn tổ chức hòa giải", "mo_ta": "Tổ hòa giải thôn hòa giải, không thành"},
+  {"loai": "khac", "ma_doan": 33, "quote": "Căn cứ kết quả đo đạc ngày 10/9/2026", "mo_ta": "Đo đạc ranh giới"},
+  {"loai": "tra_loi", "ma_doan": 31, "quote": "Số: 112/UBND-ĐC, Đại Lai, ngày 25 tháng 9 năm 2026", "mo_ta": "UBND xã trả lời, không chấp nhận khiếu nại"}
+ ],
+ "van_de": [
+  {"ma_doan": 21, "quote": "Tôi không đồng ý vì việc đo đạc ngày 10/9/2026 không có mặt gia đình tôi.", "mo_ta": "Công dân cho rằng đo đạc không có mặt gia đình"}
+ ]}

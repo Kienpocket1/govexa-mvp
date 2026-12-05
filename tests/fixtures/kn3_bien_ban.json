@@ -1,0 +1,13 @@
+{"muc": [
+  {"truong": "thoi_gian", "ma_doan": 1, "quote": "8 giờ 30 ngày 20/11/2026", "noi_dung": "8 giờ 30 ngày 20/11/2026"},
+  {"truong": "dia_diem", "ma_doan": 2, "quote": "Trụ sở tiếp công dân UBND xã Đại Lai", "noi_dung": "Trụ sở tiếp công dân UBND xã Đại Lai"},
+  {"truong": "nguoi_tiep", "ma_doan": 3, "quote": "ông Nguyễn Văn Hùng, Phó Chủ tịch UBND xã; bà Phạm Thị Lan, công chức Địa chính - Xây dựng", "noi_dung": "Ông Nguyễn Văn Hùng, Phó Chủ tịch UBND xã; bà Phạm Thị Lan, công chức Địa chính - Xây dựng"},
+  {"truong": "cong_dan", "ma_doan": 4, "quote": "ông Trần Văn Bình, CCCD 027068001234", "noi_dung": "Ông Trần Văn Bình, CCCD 027068001234"},
+  {"truong": "trinh_bay", "ma_doan": 5, "quote": "không đồng ý Văn bản 112/UBND-ĐC vì ngày đo đạc 10/9/2026 gia đình không được báo, đề nghị đo lại có mặt hai gia đình.", "noi_dung": "Ông Bình không đồng ý với Văn bản số 112/UBND-ĐC vì ngày đo đạc 10/9/2026 gia đình không được báo; đề nghị đo đạc lại có mặt hai gia đình."},
+  {"truong": "tai_lieu", "ma_doan": 6, "quote": "Ông Bình nộp 03 ảnh chụp mốc giới cũ và bản photo giấy chứng nhận thửa đất số 112.", "noi_dung": "03 ảnh chụp mốc giới cũ; bản photo giấy chứng nhận thửa đất số 112."},
+  {"truong": "y_kien", "ma_doan": 7, "quote": "UBND xã tiếp nhận ý kiến, sẽ tổ chức đo đạc lại có mặt hai gia đình và cán bộ thôn.", "noi_dung": "UBND xã tiếp nhận ý kiến, sẽ tổ chức đo đạc lại có mặt hai gia đình và cán bộ thôn."}
+ ],
+ "viec_sau_tiep": [
+  {"ma_doan": 8, "quote": "Giao công chức Địa chính - Xây dựng tổ chức đo đạc lại, xong trước ngày 05/12/2026.", "viec": "Tổ chức đo đạc lại ranh giới", "nguoi": "Công chức Địa chính - Xây dựng"},
+  {"ma_doan": 9, "quote": "Văn phòng UBND xã soạn văn bản trả lời ông Bình trước ngày 20/12/2026.", "viec": "Soạn văn bản trả lời ông Bình", "nguoi": "Văn phòng UBND xã"}
+ ]}

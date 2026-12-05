@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pg8000
+openai
+instructor>=1.15
+python-docx
+docxtpl
+openpyxl
+pymupdf==1.28.2
+pillow

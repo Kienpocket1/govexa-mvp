@@ -1,0 +1,39 @@
+{
+  "ocr": {
+    "KinhTe_T10_scan.pdf#1": "ỦY BAN NHÂN DÂN XÃ ĐẠI LAI\nBỘ PHẬN KINH TẾ\nBÁO CÁO TÌNH HÌNH SẢN XUẤT THÁNG 10/2026\n(Dữ liệu giả lập phục vụ trình diễn)\nBộ phận Kinh tế báo cáo kết quả sản xuất trong tháng như sau.",
+    "KinhTe_T10_scan.pdf#2": "I. Sản xuất nông nghiệp\nI.1. Tổng diện tích gieo cấy lúa vụ mùa toàn xã đạt 186,5 ha,\nđạt kế hoạch được giao.\nI.2. Công tác phòng trừ sâu bệnh được triển khai đúng lịch."
+  },
+  "de_cuong": {
+    "ky_bao_cao": "tháng 10/2026", "thang": 10, "nam": 2026, "han_nop": "05/11/2026",
+    "chi_tieu": [
+      {"ten_goc": "Hồ sơ TTHC tiếp nhận", "ma": "tthc_tiep_nhan", "muc": "I"},
+      {"ten_goc": "Tỷ lệ hồ sơ giải quyết đúng hạn", "ma": "tthc_dung_han", "muc": "I"},
+      {"ten_goc": "Lượt khám BHYT trạm y tế", "ma": "kham_bhyt", "muc": "II"},
+      {"ten_goc": "Kinh phí chi trả trợ cấp", "ma": "kinh_phi_tro_cap", "muc": "II"},
+      {"ten_goc": "Diện tích lúa vụ mùa", "ma": "dien_tich_lua", "muc": "III"},
+      {"ten_goc": "Vi phạm trật tự xây dựng phát hiện", "ma": "vi_pham_xd", "muc": "IV"}
+    ]
+  },
+  "chon_o": {
+    "chon": [
+      {"ma": "tthc_tiep_nhan", "ky": "nay", "ma_o": "VHXH_T10.xlsx · Sheet1!C8", "ly_do": "Đúng hàng tổng hồ sơ tiếp nhận, tháng 10"},
+      {"ma": "tthc_tiep_nhan", "ky": "truoc", "ma_o": "BC_T09.docx · Bảng 1, Dòng 2, Cột 3", "ly_do": "Đúng chỉ tiêu, tháng 9"},
+      {"ma": "tthc_dung_han_so", "ky": "nay", "ma_o": "VHXH_T10.xlsx · Sheet1!C9", "ly_do": "Số hồ sơ đúng hạn"},
+      {"ma": "tthc_dung_han", "ky": "truoc", "ma_o": "BC_T09.docx · Bảng 1, Dòng 3, Cột 3", "ly_do": "Tỷ lệ kỳ trước"},
+      {"ma": "kham_bhyt", "ky": "nay", "ma_o": "VHXH_T10.xlsx · Sheet2!D4", "ly_do": "Lượt khám BHYT"},
+      {"ma": "kham_bhyt", "ky": "truoc", "ma_o": "BC_T09.docx · Bảng 1, Dòng 4, Cột 3", "ly_do": "Kỳ trước"},
+      {"ma": "dien_tich_lua", "ky": "nay", "ma_o": "KinhTe_T10_scan.pdf · tr.2", "quote": "Tổng diện tích gieo cấy lúa vụ mùa toàn xã đạt 186,5 ha", "gia_tri": "186,5", "ly_do": "Câu nêu diện tích"},
+      {"ma": "vi_pham_xd", "ky": "nay", "ma_o": "DiaChinh_T10.docx · mục II.2", "quote": "phát hiện 09 trường hợp vi phạm trật tự xây dựng", "gia_tri": "09", "ly_do": "Câu nêu số vi phạm"},
+      {"ma": "vi_pham_xd", "ky": "truoc", "ma_o": "BC_T09.docx · Bảng 1, Dòng 6, Cột 3", "ly_do": "Kỳ trước"},
+      {"ma": "kinh_phi_tro_cap", "ky": "truoc", "ma_o": "BC_T09.docx · Bảng 1, Dòng 7, Cột 3", "ly_do": "Kỳ trước"}
+    ]
+  },
+  "thuyet_minh": {
+    "muc": [
+      {"tieu_de": "I. Cải cách hành chính", "noi_dung": "Trong tháng, xã tiếp nhận 438 hồ sơ thủ tục hành chính, tăng 26 hồ sơ so với kỳ trước; tỷ lệ giải quyết đúng hạn đạt 98,4%."},
+      {"tieu_de": "II. Văn hóa - Xã hội", "noi_dung": "Trạm y tế thực hiện 1.264 lượt khám bảo hiểm y tế. [Cần bổ sung: Kinh phí chi trả trợ cấp]."},
+      {"tieu_de": "III. Kinh tế", "noi_dung": "Diện tích lúa vụ mùa đạt 186,5 ha."},
+      {"tieu_de": "IV. Đất đai - Xây dựng", "noi_dung": "Phát hiện 9 trường hợp vi phạm trật tự xây dựng. [Cần xác minh: Tăng từ 3 lên 9, tài liệu nguồn chưa nêu nguyên nhân.]"}
+    ]
+  }
+}

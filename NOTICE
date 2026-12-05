@@ -1,0 +1,5 @@
+GOVEXA demo
+
+app/verifier.py: hàm find_text được chuyển thể từ kotaemon
+(https://github.com/Cinnamon/kotaemon, libs/kotaemon/kotaemon/indices/qa/utils.py),
+Copyright Cinnamon AI, phát hành theo Apache License 2.0.
